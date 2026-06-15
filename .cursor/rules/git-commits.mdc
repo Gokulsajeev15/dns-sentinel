@@ -1,0 +1,13 @@
+---
+description: Git commit authorship — no Cursor co-author trailers
+alwaysApply: true
+---
+
+# Git commits
+
+When creating git commits in this project:
+
+- Never add `Co-authored-by: Cursor <cursoragent@cursor.com>` or any Cursor/agent co-author trailer.
+- Never add any `Co-authored-by` line unless the user explicitly requests it.
+- Use the repository git identity: `Gokulsajeev15` / `gokulsajeev10@gmail.com`.
+- Commit messages should contain only the user's summary — no agent attribution footers.
