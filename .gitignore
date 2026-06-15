@@ -13,6 +13,7 @@ dist/
 vendor/
 
 # IDE
+.cursor/
 .idea/
 .vscode/
 *.swp
